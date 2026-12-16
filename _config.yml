@@ -1,0 +1,10 @@
+# GitHub Pages (legacy Jekyll build) publishes only the public site.
+# Internal files stay in the repo but are not served.
+# Public files: index.html, ring.js, googledb07a3684e72daa9.html, images/, files/.
+# perihelion/ is served from the separate glukicov/perihelion repo.
+exclude:
+  - CLAUDE.md
+  - tests
+  - docs
+  - .idea
+  - .github
